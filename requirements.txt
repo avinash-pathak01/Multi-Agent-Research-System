@@ -1,0 +1,27 @@
+# LangChain
+langchain
+langchain-core
+langgraph
+
+# LLM Providers or APIs (OpenRouter, Groq, etc.)
+langchain-openrouter
+langchain-groq
+
+pypdf
+python-docx
+
+# Tavily Search
+tavily-python
+
+# Web Scraping
+requests
+beautifulsoup4
+
+# Environment Variables
+python-dotenv
+
+# LangGraph Memory
+langgraph-checkpoint-sqlite
+
+# Frontend
+streamlit
